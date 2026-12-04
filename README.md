@@ -4,13 +4,13 @@ Screenshots from TikTok Ads Manager, from campaigns I ran. Account IDs are hidde
 
 | Screenshot | What it shows |
 |---|---|
-| [results-1](results-1.jpg) | 36 ads: 3,447.83 EGP spent, 25,500 impressions, 96 clicks, 13 conversions, 265.22 EGP per conversion |
-| [results-2](results-2.jpg) | Same 36 ads, browser view, date range 2026-01-24 |
-| [results-3](results-3.jpg) | A larger account: 2,095,457.88 EGP spent, 17,036,012 impressions, 3,434 conversions, 610.21 EGP per conversion |
+| Screenshot 1 | 36 ads: 3,447.83 EGP spent, 25,500 impressions, 96 clicks, 13 conversions, 265.22 EGP per conversion |
+| Screenshot 2 | Same 36 ads, browser view, date range 2026-01-24 |
+| Screenshot 3 | A larger account: 2,095,457.88 EGP spent, 17,036,012 impressions, 3,434 conversions, 610.21 EGP per conversion |
 
-![results-1](results-1.jpg)
-![results-2](results-2.jpg)
-![results-3](results-3.jpg)
+<img src="https://github.com/user-attachments/assets/2b3a34e8-0302-4cad-ba86-8bf8698f1bce" alt="Results screenshot 1" width="900">
+<img src="https://github.com/user-attachments/assets/047e8cee-e3cd-4d08-8a33-96b9b3a7a6dd" alt="Results screenshot 2" width="900">
+<img src="https://github.com/user-attachments/assets/b62181e7-7d02-4a6e-901b-67589426437d" alt="Results screenshot 3" width="900">
 
 ## Platforms
 
