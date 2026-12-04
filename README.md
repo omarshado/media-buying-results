@@ -1,6 +1,6 @@
 # Media buying results
 
-Screenshots from TikTok Ads Manager, from campaigns I ran. Account IDs are hidden. Numbers are as shown in the dashboard, in Egyptian pounds (EGP).
+Screenshots from TikTok Ads Manager, from campaigns I ran. Account IDs and ad names are hidden. Numbers are as shown in the dashboard, in Egyptian pounds (EGP).
 
 | Screenshot | What it shows |
 |---|---|
@@ -9,7 +9,7 @@ Screenshots from TikTok Ads Manager, from campaigns I ran. Account IDs are hidde
 | Screenshot 3 | A larger account: 2,095,457.88 EGP spent, 17,036,012 impressions, 3,434 conversions, 610.21 EGP per conversion |
 
 <img src="https://github.com/user-attachments/assets/2b3a34e8-0302-4cad-ba86-8bf8698f1bce" alt="Results screenshot 1" width="900">
-<img src="https://github.com/user-attachments/assets/047e8cee-e3cd-4d08-8a33-96b9b3a7a6dd" alt="Results screenshot 2" width="900">
+<img src="https://github.com/user-attachments/assets/6daad172-0397-4c52-9e4f-7484a89ba68c" alt="Results screenshot 2" width="900">
 <img src="https://github.com/user-attachments/assets/b62181e7-7d02-4a6e-901b-67589426437d" alt="Results screenshot 3" width="900">
 
 ## Platforms
